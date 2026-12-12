@@ -1,0 +1,8 @@
+{
+  "scope": "Mustache 变量替换、缺失为空、HTML 转义。没有分区、循环或局部模板。",
+  "domain": "8 种输入与 0 到 7 字节输出预算。",
+  "mutant": [
+    "    if tmp.len > limit { return false; }",
+    "    if tmp.len >= limit { return false; }"
+  ]
+}
